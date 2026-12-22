@@ -4,6 +4,7 @@ Game servers in Docker, with every setting and your mods kept in git:
 
 - **7 Days to Die**: below, and `images/7dtd/README.md`
 - **Valheim**: server settings and world modifiers, see [Valheim](#valheim)
+- **Create and Colony** (Minecraft modpack): see [Create and Colony](#create-and-colony)
 
 ## Quick start
 
@@ -51,6 +52,17 @@ docker compose -f images/valheim/docker-compose.yml logs -f valheim
 - `configs/valheim/server.env` holds the shared settings: name, public listing, crossplay, admins, updates, backups, mods.
 - `configs/valheim/world.env` sets the save name and the world modifiers. The seed is fixed when the world is created; see `configs/valheim/README.md`.
 - `configs/valheim/README.md` lists every modifier and value; `images/valheim/README.md` has the rest. Forward UDP 2456–2458. x86_64 hosts only.
+
+## Create and Colony
+
+```bash
+docker compose -f images/create-and-colony/docker-compose.yml up -d
+docker compose -f images/create-and-colony/docker-compose.yml logs -f create-and-colony
+```
+
+- `configs/create-and-colony/server.env` holds the settings: who can join, admins, difficulty, memory. `mods.txt` next to it lists the mods.
+- `images/create-and-colony/README.md` says how to join and how to start a new world. Forward TCP and UDP 25565, and UDP 24454 for voice chat.
+- It uses up to about 11 GB of memory, so stop other game servers first on a 16 GB machine.
 
 ## Layout
 

@@ -1,0 +1,29 @@
+# Minecraft 1.21.1 (NeoForge) server for the modpack "Create and colony - Create Aeronautics version!":
+#   docker compose -f images/create-and-colony/docker-compose.yml up -d
+# Settings come from ../../configs/create-and-colony, the world and mods land in ../../servers/create-and-colony.
+services:
+  create-and-colony:
+    image: itzg/minecraft-server:java21 # Minecraft 1.21.1 runs on Java 21
+    container_name: create-and-colony
+    restart: unless-stopped
+    ports:
+      - "25565:25565/tcp"
+      - "25565:25565/udp" # smoother airships; without it they use TCP
+      - "24454:24454/udp" # voice chat
+    env_file:
+      - ../../configs/create-and-colony/server.env
+    environment:
+      EULA: "TRUE" # https://aka.ms/MinecraftEULA
+      TYPE: NEOFORGE
+      VERSION: "1.21.1"
+      NEOFORGE_VERSION: "21.1.230" # the version the modpack uses
+      # The author publishes no server pack. The modpack file itself supplies the
+      # mod settings, and mods.txt lists the mods a server needs.
+      # https://www.curseforge.com/minecraft/modpacks/create-and-colony-create-aeronautics-version
+      GENERIC_PACK: https://mediafilez.forgecdn.net/files/8143/916/cac%20aeronautics.zip # 2.0: players need this same version
+      MODS_FILE: /setup/mods.txt
+      USE_AIKAR_FLAGS: "true" # fewer pauses with a large heap
+    volumes:
+      - ../../servers/create-and-colony:/data # world, mods, mod config
+      - ../../configs/create-and-colony:/setup:ro
+    stop_grace_period: 2m # time to save the world on stop

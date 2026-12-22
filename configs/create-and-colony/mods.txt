@@ -1,0 +1,208 @@
+# Mods the server installs: Create and Colony - Create Aeronautics version, 2.0.
+# Made from the modpack's manifest, so the versions match what players get.
+
+https://mediafilez.forgecdn.net/files/7583/320/accessories-neoforge-1.1.0-beta.53%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/5437/78/advanced_music_mod-neoforge-2.0.2%2B1.21.jar
+https://mediafilez.forgecdn.net/files/7039/369/advancednetherite-neoforge-2.3.1-1.21.1.jar
+https://mediafilez.forgecdn.net/files/7977/632/aerocopycats-1.1.1.jar
+https://mediafilez.forgecdn.net/files/7043/502/aether-1.21.1-1.5.10-neoforge.jar
+https://mediafilez.forgecdn.net/files/7528/193/alexsmobs-1.22.17.jar
+https://mediafilez.forgecdn.net/files/7854/442/appleskin-neoforge-mc1.21-3.0.9.jar
+https://mediafilez.forgecdn.net/files/5786/327/architectury-13.0.8-neoforge.jar
+https://mediafilez.forgecdn.net/files/5470/464/armorstandarms-neoforge-1.21-1.0.1.jar
+https://mediafilez.forgecdn.net/files/7875/426/artifacts-neoforge-13.2.1.jar
+https://mediafilez.forgecdn.net/files/7420/963/balm-neoforge-1.21.1-21.0.56.jar
+https://mediafilez.forgecdn.net/files/8072/386/beekeeperhut-neoforge-3.0.3%2Bmc1.21.1.jar
+https://mediafilez.forgecdn.net/files/7251/965/BiomesOPlenty-neoforge-1.21.1-21.1.0.13.jar
+https://mediafilez.forgecdn.net/files/7541/336/blockui-1.0.209-1.21.1.jar
+https://mediafilez.forgecdn.net/files/7606/240/bookshelf-neoforge-1.21.1-21.1.81.jar
+https://mediafilez.forgecdn.net/files/5694/215/caelus-neoforge-7.0.1%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/7141/559/cataclysmfortresses-1.21.1-NeoForge.jar
+https://mediafilez.forgecdn.net/files/5813/117/chipped-neoforge-1.21.1-4.0.2.jar
+https://mediafilez.forgecdn.net/files/7982/52/citadel-1.21.1-2.7.6.jar
+https://mediafilez.forgecdn.net/files/5729/127/cloth-config-15.0.140-neoforge.jar
+https://mediafilez.forgecdn.net/files/5623/731/Clumps-neoforge-1.21.1-19.0.0.1.jar
+https://mediafilez.forgecdn.net/files/8021/351/collective-1.21.1-8.22.jar
+https://mediafilez.forgecdn.net/files/7515/858/comforts-neoforge-9.0.5%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/7634/148/connector-2.0.0-beta.14%2B1.21.1-full.jar
+https://mediafilez.forgecdn.net/files/5618/470/ConnectorExtras-1.12.1%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/8056/595/cookingforblockheads-neoforge-1.21.1-21.1.23.jar
+https://mediafilez.forgecdn.net/files/7251/823/copycats-3.0.4%2Bmc.1.21.1-neoforge.jar
+https://mediafilez.forgecdn.net/files/7796/187/coroutil-neoforge-1.21.0-1.3.9.jar
+https://mediafilez.forgecdn.net/files/7963/363/create-1.21.1-6.0.10.jar
+https://mediafilez.forgecdn.net/files/8003/941/create-aeronautics-bundled-1.21.1-1.2.1.jar
+https://mediafilez.forgecdn.net/files/8023/674/create-central-kitchen-2.4.0.jar
+https://mediafilez.forgecdn.net/files/7970/748/create-enchantment-industry-2.3.1.jar
+https://mediafilez.forgecdn.net/files/8074/680/create_colony_logistics-1.2.7.jar
+https://mediafilez.forgecdn.net/files/8126/570/create_power_loader-2.0.5-mc1.21.1.jar
+https://mediafilez.forgecdn.net/files/7518/252/createaddition-1.5.10.jar
+https://mediafilez.forgecdn.net/files/7943/181/createdeco-2.1.3.jar
+https://mediafilez.forgecdn.net/files/8097/174/CreateDragonsPlus-1.10.1.jar
+https://mediafilez.forgecdn.net/files/7476/105/CreateOPlenty-NeoForge-Create%2B6.0.7-3.0.jar
+https://mediafilez.forgecdn.net/files/8127/271/CreativeCore_NEOFORGE_v2.13.39_mc1.21.1.jar
+https://mediafilez.forgecdn.net/files/6051/279/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar
+https://mediafilez.forgecdn.net/files/8129/847/cristellib-neoforge-1.21.1-3.1.5.jar
+https://mediafilez.forgecdn.net/files/6529/130/curios-neoforge-9.5.1%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/7940/538/deeperdarker-neoforge-1.21.1-1.4.jar
+https://mediafilez.forgecdn.net/files/7812/603/domum-ornamentum-1.0.233-snapshot-main.jar
+https://mediafilez.forgecdn.net/files/7143/842/doubledoors-1.21.1-7.2.jar
+https://mediafilez.forgecdn.net/files/7943/676/dummmmmmy-1.21-2.0.12-neoforge.jar
+https://mediafilez.forgecdn.net/files/8028/886/EasierSleeping-1.21.1-4.0.1.jar
+https://mediafilez.forgecdn.net/files/5733/955/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar
+https://mediafilez.forgecdn.net/files/5778/461/elytraslot-neoforge-9.0.2%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/8081/408/emi-1.1.24%2B1.21.1%2Bneoforge.jar
+https://mediafilez.forgecdn.net/files/7417/271/emi_loot-0.7.9%2B1.21%2Bneoforge.jar
+https://mediafilez.forgecdn.net/files/6941/989/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar
+https://mediafilez.forgecdn.net/files/5625/392/endrem-neoforge-1.21.X-6.0.2.jar
+https://mediafilez.forgecdn.net/files/7147/529/endrem_additions-neoforge-1.1.0.jar
+https://mediafilez.forgecdn.net/files/7803/552/epic-knights-1.21.1-neoforge-10.12.jar
+https://mediafilez.forgecdn.net/files/7892/943/ExplorersCompass-1.21.1-3.4.0-neoforge.jar
+https://mediafilez.forgecdn.net/files/6835/168/FallingTree-1.21.1-1.21.1.11.jar
+https://mediafilez.forgecdn.net/files/8089/432/fancymenu_neoforge_3.9.1_MC_1.21.1.jar
+https://mediafilez.forgecdn.net/files/8083/481/FarmersDelight-1.21.1-1.3.2.jar
+https://mediafilez.forgecdn.net/files/6751/551/FastFurnace-1.21.1-9.0.1.jar
+https://mediafilez.forgecdn.net/files/6751/534/FastWorkbench-1.21.1-9.1.3.jar
+https://mediafilez.forgecdn.net/files/7524/151/ferritecore-7.0.3-neoforge.jar
+https://mediafilez.forgecdn.net/files/7072/803/flowerymooblooms-neoforge-3.0.2%2Bmc1.21.1.jar
+https://mediafilez.forgecdn.net/files/7658/611/forgified-fabric-api-0.116.7%2B2.2.4%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/7530/361/framework-neoforge-1.21.1-0.13.11.jar
+https://mediafilez.forgecdn.net/files/7983/679/friendsandfoes-neoforge-4.0.25%2Bmc1.21.1.jar
+https://mediafilez.forgecdn.net/files/7746/959/ftb-library-neoforge-2101.1.31.jar
+https://mediafilez.forgecdn.net/files/7878/281/ftb-teams-neoforge-2101.1.10.jar
+https://mediafilez.forgecdn.net/files/7568/897/fzzy_config-0.7.6%2B1.21%2Bneoforge.jar
+https://mediafilez.forgecdn.net/files/7707/149/geckolib-neoforge-1.21.1-4.8.4.jar
+https://mediafilez.forgecdn.net/files/8109/792/GlitchCore-neoforge-1.21.1-2.1.0.2.jar
+https://mediafilez.forgecdn.net/files/5902/913/gml-6.0.2.jar
+https://mediafilez.forgecdn.net/files/6427/515/goblintraders-neoforge-1.21.1-1.11.2.jar
+https://mediafilez.forgecdn.net/files/8112/26/guardvillagers-2.4.8-1.21.1.jar
+https://mediafilez.forgecdn.net/files/6052/947/immersivelanterns-neoforge-1.0.6-1.21.1.jar
+https://mediafilez.forgecdn.net/files/6480/770/immersivemessages-neoforge-1.0.18-1.21.1.jar
+https://mediafilez.forgecdn.net/files/6407/807/invtweaks-1.21.1-1.3.2.jar
+https://mediafilez.forgecdn.net/files/5491/156/ironchest-1.21-neoforge-16.0.7.jar
+https://mediafilez.forgecdn.net/files/7034/259/ironfurnaces-neoforge-1.21.1-4.3.2.jar
+https://mediafilez.forgecdn.net/files/7545/219/Jade-1.21.1-NeoForge-15.10.5.jar
+https://mediafilez.forgecdn.net/files/5721/338/jadecolonies-1.21.1-1.6.0.jar
+https://mediafilez.forgecdn.net/files/7391/682/jei-1.21.1-neoforge-19.27.0.336.jar
+https://mediafilez.forgecdn.net/files/8124/994/journeymap-neoforge-1.21.1-6.0.0-beta.77.jar
+https://mediafilez.forgecdn.net/files/5453/385/konkrete_neoforge_1.9.9_MC_1.21.jar
+https://mediafilez.forgecdn.net/files/7471/280/kotlinforforge-5.11.0-all.jar
+https://mediafilez.forgecdn.net/files/8095/590/L_Ender%27s%20Cataclysm%201.21.1-3.28.jar
+https://mediafilez.forgecdn.net/files/8094/835/lionfishapi-3.0-beta.jar
+https://mediafilez.forgecdn.net/files/7740/400/lithium-neoforge-0.15.3%2Bmc1.21.1.jar
+https://mediafilez.forgecdn.net/files/8041/234/lootr-neoforge-1.21.1-1.11.37.120.jar
+https://mediafilez.forgecdn.net/files/5453/382/melody_neoforge_1.0.10_MC_1.21.jar
+https://mediafilez.forgecdn.net/files/8138/370/minecolonies-1.1.1319-1.21.1.jar
+https://mediafilez.forgecdn.net/files/8141/551/modernfix-neoforge-5.27.11%2Bmc1.21.1.jar
+https://mediafilez.forgecdn.net/files/8129/552/moonlight-neoforge-1.21.1-3.0.14.jar
+https://mediafilez.forgecdn.net/files/7760/267/mowziesmobs-1.21.1-1.8.2.jar
+https://mediafilez.forgecdn.net/files/6803/126/mru-1.0.19%2BLTS%2B1.21.1%2Bneoforge.jar
+https://mediafilez.forgecdn.net/files/7097/877/multipiston-1.2.58-1.21.1.jar
+https://mediafilez.forgecdn.net/files/7232/511/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar
+https://mediafilez.forgecdn.net/files/7892/954/NaturesCompass-1.21.1-3.4.0-neoforge.jar
+https://mediafilez.forgecdn.net/files/6785/734/owo-lib-neoforge-0.12.15.5-beta.1%2B1.21.jar
+https://mediafilez.forgecdn.net/files/6409/785/PickUpNotifier-v21.1.1-1.21.1-NeoForge.jar
+https://mediafilez.forgecdn.net/files/6926/281/Placebo-1.21.1-9.9.1.jar
+https://mediafilez.forgecdn.net/files/6794/589/polymorph-neoforge-1.1.0%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/6961/457/prickle-neoforge-1.21.1-21.1.11.jar
+https://mediafilez.forgecdn.net/files/6992/307/puffish_biome_dither-1.0.0-1.21-neoforge.jar
+https://mediafilez.forgecdn.net/files/8134/779/PuzzlesLib-v21.1.46-1.21.1-NeoForge.jar
+https://mediafilez.forgecdn.net/files/7039/230/Raided-1.21.1-0.1.6.jar
+https://mediafilez.forgecdn.net/files/8095/851/railways-0.2.0%2Bneoforge-mc1.21.1.jar
+https://mediafilez.forgecdn.net/files/7687/594/rechiseled-1.2.4-neoforge-mc1.21.jar
+https://mediafilez.forgecdn.net/files/7524/185/rechiseled_chipped-2.0-1.21.1.jar
+https://mediafilez.forgecdn.net/files/7473/565/refurbished_furniture-neoforge-1.21.1-1.0.22.jar
+https://mediafilez.forgecdn.net/files/6467/772/resourcefulconfig-neoforge-1.21-3.0.11.jar
+https://mediafilez.forgecdn.net/files/5973/188/resourcefullib-neoforge-1.21-3.0.12.jar
+https://mediafilez.forgecdn.net/files/5436/58/Retraining-neoforge-1.21-2.0.0.jar
+https://mediafilez.forgecdn.net/files/8007/5/sable-neoforge-1.21.1-1.2.2.jar
+https://mediafilez.forgecdn.net/files/7768/285/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/6776/225/sit-1.21.1-1.4.jar
+https://mediafilez.forgecdn.net/files/7738/176/sliceanddice-forge-4.2.4.jar
+https://mediafilez.forgecdn.net/files/8136/855/sophisticatedbackpacks-1.21.1-3.25.49.1788.jar
+https://mediafilez.forgecdn.net/files/8140/101/sophisticatedcore-1.21.1-1.4.42.1878.jar
+https://mediafilez.forgecdn.net/files/8136/817/sophisticatedstorage-1.21.1-1.5.50.1743.jar
+https://mediafilez.forgecdn.net/files/8138/382/structurize-1.0.830-1.21.1.jar
+https://mediafilez.forgecdn.net/files/8008/312/SubtleEffects-neoforge-1.21.1-1.14.3.jar
+https://mediafilez.forgecdn.net/files/5546/996/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar
+https://mediafilez.forgecdn.net/files/7783/425/supermartijn642corelib-1.1.21-neoforge-mc1.21.jar
+https://mediafilez.forgecdn.net/files/8120/873/supplementaries-neoforge-1.21.1-3.6.5.jar
+https://mediafilez.forgecdn.net/files/8130/49/t_and_t-neoforge-fabric-1.13.9%2B1.21.1.jar
+https://mediafilez.forgecdn.net/files/6054/947/TerraBlender-neoforge-1.21.1-4.1.0.8.jar
+https://mediafilez.forgecdn.net/files/7356/487/tlib-neoforge-1.4.1-1.21.1.jar
+https://mediafilez.forgecdn.net/files/7917/7/toms_storage-1.21-2.3.2.jar
+https://mediafilez.forgecdn.net/files/7197/218/torchmaster-neoforge-1.21.1-21.1.9.jar
+https://mediafilez.forgecdn.net/files/5653/504/towntalk-1.2.0.jar
+https://mediafilez.forgecdn.net/files/8019/502/trashslot-neoforge-1.21.1-21.1.10.jar
+https://mediafilez.forgecdn.net/files/7797/302/twilightforest-1.21.1-4.8.3345-universal.jar
+https://mediafilez.forgecdn.net/files/6533/725/txnilib-neoforge-1.0.24-1.21.1.jar
+https://mediafilez.forgecdn.net/files/8004/269/variantsandventures-neoforge-1.0.24%2Bmc1.21.1.jar
+https://mediafilez.forgecdn.net/files/8021/602/villagernames-1.21.1-8.4.jar
+https://mediafilez.forgecdn.net/files/8037/683/voicechat-neoforge-1.21.1-2.6.17.jar
+https://mediafilez.forgecdn.net/files/6418/577/watut-neoforge-1.21.0-1.2.7.jar
+https://mediafilez.forgecdn.net/files/5842/36/xptome-1.21.1-2.4.jar
+https://mediafilez.forgecdn.net/files/7437/845/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar
+https://mediafilez.forgecdn.net/files/6684/166/youre-in-grave-danger-neoforge-2.0.13.jar
+https://mediafilez.forgecdn.net/files/6715/463/YungsApi-1.21.1-NeoForge-5.1.6.jar
+https://mediafilez.forgecdn.net/files/5954/804/YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar
+https://mediafilez.forgecdn.net/files/6300/968/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar
+https://mediafilez.forgecdn.net/files/5924/482/YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar
+https://mediafilez.forgecdn.net/files/5812/193/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar
+https://mediafilez.forgecdn.net/files/6606/621/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar
+https://mediafilez.forgecdn.net/files/5924/487/YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar
+https://mediafilez.forgecdn.net/files/6272/264/YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar
+https://mediafilez.forgecdn.net/files/5812/532/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar
+
+# Left out: these only do something in the game client (graphics, menus, sounds).
+# advancements_reloaded-0.6.1-neoforge-1.21.1.jar
+# AmbientSounds_NEOFORGE_v6.3.8_mc1.21.1.jar
+# athena-neoforge-1.21.1-4.0.6.jar
+# better-clouds-1.7.20-alpha+1.21.1-neoforge.rev.4c611d9.jar
+# better_modlist-1.1.22.jar
+# boatiview-neoforge-0.0.6-1.21.1.jar
+# BridgingMod-2.6.2+1.21.1.neoforge-release.jar
+# BSL_v10.1.1.zip
+# chat_heads-0.15.1-neoforge-1.21.jar
+# ComplementaryReimagined_r5.8.1.zip
+# Controlling-neoforge-1.21.1-19.0.5.jar
+# coolrain-1.1.0-1.21.1-neoforge.jar
+# Drip Sounds-0.5.2+1.21.8-NeoForge.jar
+# drippyloadingscreen_neoforge_3.1.2_MC_1.21.1.jar
+# durabilitytooltip-1.1.6-neoforge-mc1.21.jar
+# eatinganimation-1.21.0-6.0.1.jar
+# effectual-neoforge-1.3.1-1.21.1.jar
+# emi_enchanting-0.1.2+1.21+neoforge.jar
+# enchdesc-neoforge-1.21.1-21.1.9.jar
+# entityculling-neoforge-1.10.2-mc1.21.1.jar
+# Essential_1-3-10-9_neoforge_1-21-1.jar
+# explosiveenhancement-neoforge-1.21.1-1.1.2.jar
+# fallingleaves-1.21.1-2.5.1.jar
+# fancytoasts-neoforge-1.21.1-1.4.7.jar
+# fusion-1.2.12-neoforge-mc1.21.1.jar
+# immersivearmorhud-neoforge-1.0.1-1.21.1.jar
+# immersivedamageindicators-neoforge-1.0.0-1.21.1.jar
+# InvMove-0.9.3+1.21.1-NeoForge.jar
+# iris-neoforge-1.8.12+mc1.21.1.jar
+# justenoughbreeding-neoforge-1.21.1-3.1.0.jar
+# JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar
+# JustEnoughResources-NeoForge-1.21.1-1.6.0.17.jar
+# justzoom_neoforge_2.1.0_MC_1.21.1.jar
+# miningspeedtooltips-neoforge-1.0.0-1.21.1.jar
+# MouseTweaks-neoforge-mc1.21-2.26.1.jar
+# musicnotification-neoforge-3.0.0+mc1.21.1.jar
+# ParticleEffects-1.4.0+1.21.1+neoforge.jar
+# particlerain-4.0.0-beta.10+1.21.1-neoforge.jar
+# particular-1.21.1-NeoForge-1.1.7.jar
+# polytone-1.21-3.6.7-neoforge.jar
+# PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar
+# Searchables-neoforge-1.21.1-1.0.2.jar
+# skinlayers3d-neoforge-1.11.1-mc1.21.1.jar
+# smoothskies-2.10.4+1.21.1-neoforge.jar
+# sodium-neoforge-0.6.13+mc1.21.1.jar
+# sodiumdynamiclights-neoforge-1.0.10-1.21.1.jar
+# sodiumextras-neoforge-1.0.8-1.21.1.jar
+# sound-physics-remastered-neoforge-1.21.1-1.5.1.jar
+# Sounds x Create V1.4.zip
+# sounds-2.4.22+lts+1.21.1-neoforge.jar
+# statuseffectbars-1.21.1-NeoForge-1.0.2.jar
+# superDuperVanilla.zip
+# VanillaPlus_v3.3.zip
