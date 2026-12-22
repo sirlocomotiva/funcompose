@@ -10,8 +10,8 @@ services:
     restart: unless-stopped
     cap_add:
       - sys_nice # lets the server raise its thread priority
-    ports:
-      - "2456-2458:2456-2458/udp" # game, query, crossplay
+    # ports:
+    #   - "2456-2458:2456-2458/udp" # game, query, crossplay
     env_file:
       - ../../configs/valheim/server.env # shared server settings
       - ../../configs/valheim/world.env # world name and modifiers
@@ -24,3 +24,4 @@ services:
       - ../../servers/valheim/server:/opt/valheim # game files (about 1 GB)
       - ../../configs/valheim/bepinex/plugins:/config/bepinex/plugins:ro # your mods, used when BEPINEX=true
     stop_grace_period: 2m # time to save the world on stop
+    network_mode: "host"

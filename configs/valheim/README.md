@@ -74,4 +74,10 @@ misspelled name or value is ignored without an error.
 Set `BEPINEX=true` in `server.env` and put BepInEx plugins in
 `bepinex/plugins/`. They are copied into the server on every start, and removed
 from it when you delete them here. Plugin config files are written to
-`servers/valheim/config/bepinex/config/`. Every player needs the same mods.
+`servers/valheim/config/bepinex/`. Players need the same mods unless the mod
+says it works with vanilla clients.
+
+Installed: `CW_Jesse.BetterNetworking.dll`, Better Networking 2.3.3 from
+[Somni's fork](https://thunderstore.io/c/valheim/p/Somni/BetterNetworking_Valheim/).
+It raises Valheim's per-player send rate. Vanilla clients still benefit;
+players who install it as well also get compression.
